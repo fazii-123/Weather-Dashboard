@@ -1,0 +1,34 @@
+body {
+  margin: 0;
+  background-color: #F7F7F7;
+  font-family: 'Open Sans', sans-serif;
+}
+
+.app main {
+  padding: 20px;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+body.light {
+  background-color: #f2f2f2;
+  color: #222;
+}
+
+body.dark {
+  background-color: #1e1e1e;
+  color: #eee;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
